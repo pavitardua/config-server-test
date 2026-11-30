@@ -10,3 +10,6 @@ spring:
         hikari.data-source-properties.encrypt: false
     jpa:
         show-sql: false
+
+    jackson:
+        use-jackson2-defaults: true

@@ -9,3 +9,6 @@ spring:
         username: '{cipher}fcbe070860e6d29c97b92889ebdbbd375b455a68bfb942fd4279c71481df52a3'
     jpa:
         show-sql: false
+
+    jackson:
+        use-jackson2-defaults: true
