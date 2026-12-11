@@ -9,53 +9,53 @@ sendgrid:
     certificationStatusSyncTemplateId: 'd-ea82ec9da32541f2a2fc9c59a5c521d9'
 cust:
     var:
-        batchAddr: http://programandregistration.coachspan.internal:9015/api/v1
-        coachRegistrationAddr: http://programandregistration.coachspan.internal:9013/api/v1
-        contactLookupAddr: http://staticComboServer.coachspan.internal:9006/
-        contentLookupAddr: http://staticComboServer.coachspan.internal:9010/api/v1/
-        designLookupAddr: http://staticComboServer.coachspan.internal:9008/
+        batchAddr: http://batch.dev.coachspan.internal:9015/api/v1
+        coachRegistrationAddr: http://coachreg.dev.coachspan.internal:9013/api/v1
+        contactLookupAddr: http://contact-lookup.dev.coachspan.internal:9006/
+        contentLookupAddr: http://content-lookup.dev.coachspan.internal:9010/api/v1/
+        designLookupAddr: http://design-lookup.dev.coachspan.internal:9008/
         divisionAddr: http://division.dev.coachspan.internal:9004/
-        emailAddr: http://programandregistration.coachspan.internal:9999
+        emailAddr: http://utility.dev.coachspan.internal:9999
         leagueAddr: http://smallServiceComboServer.coachspan.internal:9009/
         orgAddr: http://org.dev.coachspan.internal:9007/
-        personAddr: http://personServer.coachspan.internal:9002/
-        programAddr: http://programandregistration.coachspan.internal:9012/api/v1
-        programAddrv2: http://programandregistration.coachspan.internal:9012/api/v2
+        personAddr: http://person.dev.coachspan.internal:9002/
+        programAddr: http://program.dev.coachspan.internal:9012/api/v1
+        programAddrv2: http://program.dev.coachspan.internal:9012/api/v2
         seasonAddr: http://season.dev.coachspan.internal:9005/
         seasonAddrV2: http://season.dev.coachspan.internal:9005/api/v2
-        trainingAddr: http://trainingServer.coachspan.internal:9011/
+        trainingAddr: http://training.dev.coachspan.internal:9011/
 division:
     service:
         endpoint: http://division.dev.coachspan.internal:9004
 email:
     service:
-        endpoint: http://programandregistration.coachspan.internal:9999
+        endpoint: http://utility.dev.coachspan.internal:9999
 los:
     service:
-        endpoint: http://programandregistration.coachspan.internal:9012/api/v1/los
+        endpoint: http://program.dev.coachspan.internal:9012/api/v1/los
 org:
     service:
         endpoint: http://org.dev.coachspan.internal:9007/
 person:
     service:
-        endpoint: http://personServer.coachspan.internal:9002
+        endpoint: http://person.dev.coachspan.internal:9002
 program:
     service:
-        endpoint: http://programandregistration.coachspan.internal:9012
+        endpoint: http://program.dev.coachspan.internal:9012
 registration:
     service:
-        endpoint: http://programandregistration.coachspan.internal:9013/api
+        endpoint: http://coachreg.dev.coachspan.internal:9013/api
         v2:
-            endpoint: http://programandregistration.coachspan.internal:9013/api/v2
+            endpoint: http://coachreg.dev.coachspan.internal:9013/api/v2
 season:
     service:
         endpoint: http://season.dev.coachspan.internal:9005
 trainingSync:
     service:
-        endpoint: http://trainingServer.coachspan.internal:9011
+        endpoint: http://training.dev.coachspan.internal:9011
 utility:
     service:
-        endpoint: http://programandregistration.coachspan.internal:9999/api/v1
+        endpoint: http://utility.dev.coachspan.internal:9999/api/v1
 
 
 management:
