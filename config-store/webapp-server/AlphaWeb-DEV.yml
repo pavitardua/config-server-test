@@ -14,9 +14,9 @@ google:
             threshold: 0.5
 maintenanceMode: false
 security:
-    require-ssl: true
+    require-ssl: false # HTTPS ends at the load balancer, which redirects HTTP to HTTPS
 server:
-    forward-headers-strategy: NONE
+    forward-headers-strategy: NATIVE # trust X-Forwarded-Proto from the load balancer
     tomcat:
         redirect-context-root: false
     remoteip:
